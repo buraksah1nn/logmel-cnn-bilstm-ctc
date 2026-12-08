@@ -1,0 +1,27 @@
+# Sanal ortam ve IDE dosyalari
+venv/
+.venv/
+.vs/
+.vscode/
+.idea/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Veri seti ve ses dosyalari
+common-voice-scripted-speech-27-0-turkis-b14760fe/
+*.tar.gz
+*.zip
+data/
+
+# Eski ara checkpointler (yalnizca final 25k modeller repoda tutulur)
+outputs/checkpoints/cnn_bilstm_40mel.pt
+outputs/checkpoints/cnn_bilstm_80mel.pt
+
+# Ilk gelistirme deneme scriptleri
+preprocessing/fourier_donusumu_deneme.py
+preprocessing/Genlik-Zaman Grafiği.py
+preprocessing/data_etiketleme.py
+models/test_torch.py
