@@ -1,8 +1,5 @@
 # Log-Mel Tabanlı Ses Analizi ve CNN-BiLSTM-CTC ile Türkçe Konuşma Tanıma
-
-Karadeniz Teknik Üniversitesi Bilgisayar Mühendisliği **Sinyaller ve Sistemler** dersi dönem projesi kapsamında geliştirilmiş, Türkçe ses kayıtlarını sıfırdan eğitilen derin öğrenme modeliyle metne dönüştüren sistem.
-
-## Proje Özeti
+# Proje Özeti
 
 Sistem, ses sinyallerini 16 kHz mono formata dönüştürdükten sonra STFT ve Mel filtre bankası kullanarak **Log-Mel spektrogram** özniteliklerini çıkarır. Ardından PyTorch ile sıfırdan tanımlanan **CNN + 2 katmanlı BiLSTM + CTC** mimarisi üzerinden karakter düzeyinde tahmin üretir. Eğitim ve doğrulama aşamalarında **Mozilla Common Voice 27.0 (Türkçe)** veri seti kullanılmıştır.
 
@@ -58,7 +55,7 @@ python -m venv venv
 venv\Scripts\activate
 pip install -r requirements.txt
 ```
-*(GPU ile çalıştırmak için PyTorch'un CUDA destekli sürümünü [pytorch.org](https://pytorch.org/) üzerinden kurmanız gerekir.)*
+
 
 ### 2. Web Arayüzünü Başlatma
 Repoda final 25k model ağırlıkları (`outputs/checkpoints/`) bulunduğu için veri setini indirmeden doğrudan arayüzü açıp `.wav` veya `.mp3` dosyası test edebilirsiniz:
